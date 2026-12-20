@@ -33,7 +33,7 @@ This repository reports a study designed so that a null result is as informative
 
 A small synthetic task with no shortcut structure: 8-dimensional input (visual one-hot 4 + tactile one-hot 4, Gaussian noise σ = 0.35), target `y = (s + t) mod 4`. Neither modality alone carries the answer, so the network must integrate across modalities. Train 20 000 trials, 4 000 Adam steps, batch 256.
 
-Ten conditions × 10 seeds, plus a 2×2 architecture × training-history design (2 extra conditions × 10 seeds):
+Ten conditions × 10 seeds (100 models), plus a 2×2 architecture × training-history extension of 2 further conditions × 10 seeds (20 models) — 120 in total:
 
 | Condition | Recurrence | Broadcast (top-k = 4 of 8) | Training | Params |
 |---|---|---|---|---|
@@ -109,6 +109,8 @@ Balanced design, n = 10 per cell, N = 40, all effects df = (1, 36):
 | Metacognitive AUROC | 13.76 | 7.0×10⁻⁴ | .276 | 4.08 | .0508 | .102 | 7.58 | .0092 | .174 |
 
 The training and interaction rows for PCI are numerically almost identical because **the training effect exists only in the recurrent cells**: distill − CE gives PCI +0.049 (95 % CI [0.027, 0.072], t(9) = 4.91, *dz* = 1.55) in recurrent networks and +0.000 (p = .99) in feedforward ones. All three feedforward cells sit at PCI .491–.494. Partial η² values are each relative to their own error term and **must not be summed**.
+
+This confinement is indicator-specific, not a general property of the manipulation: in the feedforward cells the same protocol does move **ignition threshold** (−1.15, p = .020, *dz* = −0.90) and **Hill *n*** (+0.29, p = .035, *dz* = 0.78). Report per indicator, not as "training history does not matter".
 
 Note the composite intervention: the "distillation" cells change the data pool (40 k unlabelled), the loss (KL term), and the teacher signal at once. What the 2×2 identifies is the effect of *this training protocol*, not of a distillation mechanism in isolation.
 
