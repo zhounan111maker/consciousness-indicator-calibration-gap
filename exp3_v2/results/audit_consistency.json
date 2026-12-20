@@ -1,0 +1,116 @@
+[
+ {
+  "name": "P1 TOST p (A vs B)",
+  "recomputed": 0.000344582867789045,
+  "saved": 0.000344582867789045,
+  "ok": true
+ },
+ {
+  "name": "P1 diff A-B",
+  "recomputed": 0.0022000014781951016,
+  "saved": 0.0022000014781951016,
+  "ok": true
+ },
+ {
+  "name": "P1 acc_A",
+  "recomputed": 0.8765499949455255,
+  "saved": 0.8765499949455255,
+  "ok": true
+ },
+ {
+  "name": "P1 acc_B",
+  "recomputed": 0.8743499934673306,
+  "saved": 0.8743499934673306,
+  "ok": true
+ },
+ {
+  "name": "P2 dz PCI",
+  "recomputed": 14.992687751668466,
+  "saved": 14.992687751668466,
+  "ok": true
+ },
+ {
+  "name": "P2 dz CD",
+  "recomputed": 14.599282485602837,
+  "saved": 14.599282485602837,
+  "ok": true
+ },
+ {
+  "name": "P2 dz spread",
+  "recomputed": 6.054056390118389,
+  "saved": 6.054056390118389,
+  "ok": true
+ },
+ {
+  "name": "P3 LOCO R2 struct7",
+  "recomputed": -0.8529998804821615,
+  "saved": -0.8529998804821615,
+  "ok": true
+ },
+ {
+  "name": "P3 LOCO R2 all8",
+  "recomputed": 0.9533015495303955,
+  "saved": 0.9533015495303955,
+  "ok": true
+ },
+ {
+  "name": "P3 LOCO R2 metacog",
+  "recomputed": 0.9611038388334059,
+  "saved": 0.9611038388334059,
+  "ok": true
+ },
+ {
+  "name": "P4 seed-heldout AUC A vs B",
+  "recomputed": 1.0,
+  "saved": 1.0,
+  "ok": true
+ },
+ {
+  "name": "P5 OLS R2(ctrl) PCI",
+  "recomputed": 0.26712194224060315,
+  "saved": 0.26712194224060315,
+  "ok": true
+ },
+ {
+  "name": "P5 OLS R2(+arch) PCI",
+  "recomputed": 0.9852796833786018,
+  "saved": 0.9852796833786018,
+  "ok": true
+ },
+ {
+  "name": "P5 delta R2 PCI",
+  "recomputed": 0.7181577411379987,
+  "saved": 0.718,
+  "ok": true
+ },
+ {
+  "name": "2x2 PCI F arch",
+  "recomputed": 6398.547650944703,
+  "saved": 6398.547650944703,
+  "ok": true
+ },
+ {
+  "name": "2x2 PCI F train",
+  "recomputed": 16.931175682542854,
+  "saved": 16.931175682542854,
+  "ok": true
+ },
+ {
+  "name": "2x2 PCI F int",
+  "recomputed": 16.864121587287197,
+  "saved": 16.864121587287197,
+  "ok": true
+ },
+ {
+  "name": "2x2 PCI df",
+  "recomputed": 1.0,
+  "saved": 1.0,
+  "ok": true
+ },
+ {
+  "name": "2x2 DF err",
+  "recomputed": 36.0,
+  "saved": 36.0,
+  "ok": true
+ }
+]

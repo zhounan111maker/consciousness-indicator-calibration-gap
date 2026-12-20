@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite as below."
+title: "Functional competence does not calibrate consciousness-related structural measures"
+abstract: >-
+  A distillation and parameter-matched ablation study in small recurrent and
+  feedforward networks showing that systems can be behaviourally equivalent
+  (accuracy difference 0.22 pp under a pre-specified ±1 pp equivalence bound)
+  while differing by 15 Cohen's dz on the perturbational complexity index proxy,
+  and that structural indicators do not predict accuracy across architectures
+  (leave-one-condition-out R² = −0.85). Structural indicators identify
+  architecture (AUC 1.00) but also respond to training history (AUC 0.86 between
+  two feedforward conditions with identical parameter count and accuracy).
+type: software
+authors:
+  - family-names: Ma
+    given-names: Yipeng
+    orcid: "https://orcid.org/0009-0007-5230-7150"
+    affiliation: "Independent Researcher"
+version: 1.2.0
+date-released: 2026-12-20
+license: MIT
+repository-code: "https://github.com/zhounan111maker/consciousness-indicator-calibration-gap"
+keywords:
+  - consciousness science
+  - indicator properties
+  - perturbational complexity index
+  - causal density
+  - global workspace
+  - distillation
+  - reproducibility
+  - negative result
